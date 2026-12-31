@@ -34,6 +34,8 @@ UNINSTALL
 UPDATE
 ------
   - Update: extract the new zip over the old one, nothing else to do.
+  - Take only one, the same mod is also on the Steam Workshop:
+    https://steamcommunity.com/sharedfiles/filedetails/?id=3867397561.
 
 CONSOLE (optional, open it with ~)
 ----------------------------------

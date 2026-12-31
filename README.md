@@ -5,7 +5,9 @@
 <p align="center"><img src="docs/img/compass.jpg" alt="Toggle Compass for Kingdom Come: Deliverance II, key H"></p>
 
 Press **H** in *Kingdom Come: Deliverance II* and the compass is gone. Press **H** again and it is back. The rest of the HUD stays.
-[**Download on Nexus Mods**](https://www.nexusmods.com/kingdomcomedeliverance2/mods/4323) · [Changelog](CHANGELOG.md)
+[**Download on Nexus Mods**](https://www.nexusmods.com/kingdomcomedeliverance2/mods/4323) · [**Steam Workshop**](https://steamcommunity.com/sharedfiles/filedetails/?id=3867397561) (take only one) · [Changelog](CHANGELOG.md)
+
+<p align="center"><img src="docs/img/compass_pair.jpg" alt="The same view before and after pressing H"></p>
 
 - No launch options, no `user.cfg`, no `-devmode`. No game file is replaced, nothing is written into your saves or settings.
 - A hidden compass stays hidden when you load a save. After a restart of the game it is back.

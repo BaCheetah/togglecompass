@@ -13,6 +13,7 @@ built on it do nothing in this version. `bind` lines in a `user.cfg` would also 
 - The clip as a whole has to go: besides the strip and the two layers of markers it has parts without a name (frame, pointer).
 - Crime, wanted and trespassing signs are clips of their own and stay.
 - In the game (user, 18:41 and 18:53): off and on again with every press, one log line per press although the key is bound twice (at the start of the mod and when a save is loaded).
+- Hidden, then a save loaded (19:02:56 and 19:03:32): it stays hidden. Hidden, loaded, H (19:08:13, 19:08:20, 19:08:33): it is back in its place. A talk does not bring it back.
 - Offline (`tests/test_mod.py`): also stays away when the game switches the visibility and when a load builds the HUD anew.
 
 ## 3. Free keys
