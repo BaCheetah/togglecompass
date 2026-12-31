@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<kcd_mod>
+  <info>
+    <name>Toggle Compass</name>
+    <modid>togglecompass</modid>
+    <description>Press H to hide the compass, press it again to bring it back.</description>
+    <author>BaCheetah</author>
+    <version>1.0.0</version>
+    <created_on>2026-12-31</created_on>
+    <modifies_level>false</modifies_level>
+  </info>
+</kcd_mod>
